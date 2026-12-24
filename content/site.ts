@@ -42,7 +42,7 @@ export const site: SiteContent = {
   title: "Fullstack Developer",
   tagline:
     "I build complete web applications — from responsive React interfaces to the APIs, databases, and business logic behind them.",
-  techLine: ["Next.js", "TypeScript", "Node", "PHP", "PostgreSQL"],
+  techLine: ["Next.js", "TypeScript", "NestJS", "PHP", "PostgreSQL"],
   badge: "NASA Space Apps regional winner",
   badgeUrl:
     "https://www.linkedin.com/posts/adegoke-julius_nasaspaceapps-innovation-hackathon-activity-7381793986018963456-nnPq",
@@ -90,7 +90,7 @@ export const site: SiteContent = {
     {
       title: "Backend & APIs",
       description:
-        "Node.js, PHP, REST APIs, authentication, integrations (Paystack, Stripe, SES).",
+        "NestJS, Node.js, PHP, REST APIs, authentication, integrations (Paystack, Stripe, SES).",
       icon: "server",
     },
     {
@@ -102,7 +102,7 @@ export const site: SiteContent = {
     {
       title: "Performance",
       description:
-        "Core Web Vitals, Lighthouse; 35% load-time reduction on a production React dashboard.",
+        "Core Web Vitals, Lighthouse; 35% faster page loads across client WordPress sites.",
       icon: "gauge",
     },
   ],

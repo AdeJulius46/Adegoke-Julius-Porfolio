@@ -10,7 +10,7 @@ export const skills: SkillGroup[] = [
   },
   {
     group: "Backend",
-    items: ["Node.js", "PHP", "REST APIs", "Auth.js", "Prisma"],
+    items: ["NestJS", "Node.js", "PHP", "REST APIs", "Auth.js", "Prisma"],
   },
   {
     group: "Databases",
@@ -19,6 +19,10 @@ export const skills: SkillGroup[] = [
   {
     group: "CMS / Commerce",
     items: ["WordPress", "Shopify"],
+  },
+  {
+    group: "Testing",
+    items: ["Jest", "Vitest", "Playwright"],
   },
   {
     group: "Tools & Infra",

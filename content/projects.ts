@@ -85,9 +85,9 @@ export const projects: Project[] = [
     problem:
       "A restaurant client running multiple branches needed one system to track orders through the kitchen, manage inventory and tables per branch, and keep staff and customer records centralized, rather than juggling per-branch tools.",
     architecture:
-      "Kitcheck is a Next.js dashboard application with TypeScript, using Prisma and PostgreSQL to model branches, orders, kitchen status, inventory, tables, staff, and customers as related tables — so a branch switch (via the branch selector) scopes the whole dashboard to that location's data. The kitchen view tracks each order through New → Preparing → Ready → Completed states in real time.",
+      "Kitcheck has a Next.js dashboard and NestJS backend services, both in TypeScript, using Prisma and PostgreSQL to model branches, orders, kitchen status, inventory, tables, staff, and customers as related tables — so a branch switch (via the branch selector) scopes the whole dashboard to that location's data. The kitchen view tracks each order through New → Preparing → Ready → Completed states in real time.",
     role: "Sole developer",
-    stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+    stack: ["Next.js", "NestJS", "TypeScript", "Prisma", "PostgreSQL"],
     category: "Fullstack",
     featured: true,
     githubPrivate: true,
@@ -101,9 +101,9 @@ export const projects: Project[] = [
     problem:
       "Planning a wedding means coordinating guests, a budget, and vendors (photographers, event planners, and more) across disconnected tools. Afloria brings guest management, vendor discovery, budgeting, and a countdown-driven planning dashboard into one place.",
     architecture:
-      "Afloria is a Next.js application with TypeScript, using Prisma and PostgreSQL to model couples, guest lists, vendors, bookings, and budget line items. The planning dashboard aggregates RSVP status and budget-utilization charts per couple, alongside a vendor marketplace for discovering and messaging photographers, planners, and other wedding vendors, and a built-in wedding website builder.",
-    role: "Sole developer",
-    stack: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+      "I built the frontend in Next.js and TypeScript. The NestJS backend services use Prisma and PostgreSQL to model couples, guest lists, vendors, bookings, and budget line items. The planning dashboard aggregates RSVP status and budget-utilization charts per couple, alongside a vendor marketplace for discovering and messaging photographers, planners, and other wedding vendors, and a built-in wedding website builder.",
+    role: "Frontend developer",
+    stack: ["Next.js", "NestJS", "TypeScript", "Prisma", "PostgreSQL"],
     category: "Fullstack",
     featured: true,
     githubPrivate: true,
@@ -130,24 +130,26 @@ export const projects: Project[] = [
   // --- Next.js ---
   {
     slug: "thenodapp",
-    title: "TheNodApp",
-    summary: "A Next.js web application built and shipped to production.",
-    role: "Frontend developer",
-    stack: ["Next.js"],
-    category: "Next.js",
+    title: "The Nod App",
+    summary:
+      "A WordPress site for The Nod App, a Canadian app that shares weekly deals from makers.",
+    role: "WordPress developer",
+    stack: ["WordPress"],
+    category: "WordPress",
     featured: false,
     liveUrl: "https://thenodapp.ca/",
     images: ["/images/projects/thenodapp.png"],
   },
   {
     slug: "active-recovery",
-    title: "Active Recovery",
-    summary: "A Next.js site built for an active-recovery/wellness brand.",
+    title: "Active in Recovery",
+    summary:
+      "An animated Next.js site for an addiction recovery organization in Wyoming, USA.",
     role: "Frontend developer",
     stack: ["Next.js"],
     category: "Next.js",
     featured: false,
-    liveUrl: "https://anime-92d8.vercel.app/",
+    liveUrl: "https://activeinrecovery.org/",
     images: ["/images/projects/active-recovery.png"],
   },
   {
@@ -163,25 +165,26 @@ export const projects: Project[] = [
   },
   {
     slug: "3d-animation-site",
-    title: "3D Animation Website",
-    summary: "A Next.js site featuring 3D animation and visual effects.",
-    role: "Frontend developer",
-    stack: ["Next.js"],
-    category: "Next.js",
+    title: "3D product site (learning project)",
+    summary: "A learning project: a 3D product page made with Three.js, Next.js and Prismic.",
+    role: "Developer",
+    stack: ["Next.js", "Three.js", "Prismic"],
+    category: "Experiment",
     featured: false,
     liveUrl: "https://fussy1.vercel.app/",
     images: ["/images/projects/3d-animation-site.png"],
   },
   {
     slug: "onepac-plus",
-    title: "OnePac Plus",
+    title: "Onepacplus",
     summary:
       "Custom Shopify frontend interfaces with RESTful API integrations for real-time product updates.",
     role: "Frontend developer",
     stack: ["Next.js", "Shopify", "REST APIs"],
     category: "Next.js",
     featured: false,
-    liveUrl: "https://onepacplus.com/",
+    // The store is offline (checked Dec 2026). Restore when it is back:
+    // liveUrl: "https://onepacplus.com/",
     images: ["/images/projects/onepac-plus.png"],
   },
 
@@ -201,7 +204,7 @@ export const projects: Project[] = [
     slug: "isc2028",
     title: "ISC 2028",
     summary:
-      "A WordPress site for the Sillage Conference, an international conference held in Nigeria.",
+      "A WordPress site for the XXI International Silage Conference in Abuja, with registration and abstract submission.",
     role: "WordPress developer",
     stack: ["WordPress"],
     category: "WordPress",
@@ -224,7 +227,7 @@ export const projects: Project[] = [
   {
     slug: "odiohq",
     title: "Odio HQ",
-    summary: "A WordPress site built for Odio HQ.",
+    summary: "A WordPress site for a Canadian venture builder.",
     role: "WordPress developer",
     stack: ["WordPress"],
     category: "WordPress",
@@ -234,8 +237,8 @@ export const projects: Project[] = [
   },
   {
     slug: "beststep",
-    title: "BestStep",
-    summary: "A WordPress site built for BestStep.",
+    title: "Best Step",
+    summary: "A WordPress site for a property management company in Edmonton, Canada.",
     role: "WordPress developer",
     stack: ["WordPress"],
     category: "WordPress",
